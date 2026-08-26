@@ -1,123 +1,189 @@
 # Hi 👋, I'm Dhakshatha Selvaraj
 
-### 💻 Computer Science Engineering | AI & ML Enthusiast | Full-Stack Developer
+### Software Engineer | AI/ML Engineer | Generative AI Enthusiast
 
-I'm a Computer Science Engineering student specializing in **Artificial Intelligence & Machine Learning**, passionate about building intelligent, scalable, and real-world applications.
+🎓 B.E. Computer Science Engineering (AI & ML) undergraduate at
+**Sri Eshwar College of Engineering (2024–2028)**
 
-I enjoy solving problems with **Data Structures & Algorithms**, developing **AI/ML solutions**, and building full-stack applications.
+I am a **Software & AI/ML Engineer** passionate about building intelligent,
+scalable, and real-world applications. I enjoy working across the complete
+development lifecycle — from designing systems and building REST APIs to
+developing machine learning models and deploying production-ready applications.
+
+My interests include **Software Engineering, Machine Learning, Deep Learning,
+Generative AI, LLMs, RAG, Recommendation Systems, and Data Structures & Algorithms.**
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 CSE (Artificial Intelligence & Machine Learning)
-- 🏫 Sri Eshwar College of Engineering
-- 📅 2024 - 2028
-- 🤖 Interested in AI, Machine Learning & Generative AI
-- 💻 Practicing Data Structures & Algorithms
-- 🌱 Currently improving my problem-solving and system design skills
-- 🚀 Interested in building impactful real-world products
-- 🎯 Aspiring Software Engineer / AI Engineer
+- 🎓 B.E. Computer Science Engineering — AI & ML
+- 💻 Aspiring **Software Engineer & AI/ML Engineer**
+- 🤖 Interested in Machine Learning, Deep Learning & Generative AI
+- 🧠 Strong foundation in Data Structures, Algorithms & OOP
+- 📊 Experienced in Exploratory Data Analysis using NumPy, Pandas & Matplotlib
+- 🔎 Hands-on experience with Scikit-learn and ML model development
+- 🧩 Building LLM-based applications using Prompt Engineering & RAG
+- 🚀 Experienced in developing full-stack applications and REST APIs
+- ☁️ Familiar with cloud deployment and scalable backend systems
+- 🏆 Participated in hackathons, project expos and technical paper presentations
+- 📚 Always learning, building and improving
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts" />
-</p>
+### 💻 Programming Languages
 
-### AI / Machine Learning
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
-</p>
+`Python` `Java` `C` `JavaScript` `SQL`
 
-- Machine Learning
-- Deep Learning
-- NLP
-- Generative AI
-- RAG
-- Computer Vision
-- Feature Engineering
-- Model Evaluation
+### 🤖 AI / Machine Learning
 
-### Web Development
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,spring,flask,tailwind" />
-</p>
+`Machine Learning` `Deep Learning` `Generative AI`  
+`LLMs` `RAG` `Prompt Engineering` `NLP`  
+`Recommendation Systems` `Feature Engineering`
 
-### Databases & Cloud
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,aws" />
-</p>
+### 📊 Data Science
 
-### Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
-</p>
+`NumPy` `Pandas` `Matplotlib` `Scikit-learn`
 
----
+### 🌐 Software Engineering
 
-## 🚀 Featured Projects
+`React.js` `Spring Boot` `FastAPI` `Flask`  
+`Node.js` `Express.js` `REST APIs` `Tailwind CSS`
 
-### 🌸 Little Bloom
-A full-stack application built using React, Spring Boot and PostgreSQL.
+### 🗄️ Databases
 
-**Tech:** React • Spring Boot • PostgreSQL
+`PostgreSQL` `MongoDB` `Redis`
+
+### ☁️ Cloud & DevOps
+
+`AWS` `Docker` `Vercel` `Render` `Git` `GitHub`
+
+### 🧠 Core Concepts
+
+`Data Structures & Algorithms`  
+`Object-Oriented Programming`  
+`Machine Learning`  
+`Computer Networks`  
+`System Design`
 
 ---
 
-### 📄 Duely – Renewal & Expiry Manager
-An intelligent subscription and renewal management platform that extracts information from documents and helps users track upcoming renewals.
+# 🚀 Featured Projects
 
-**Tech:** React • Python • OCR • Tesseract.js • Regex
+## 🩺 RenalSense — AI-Based Kidney Monitoring Platform
 
----
+An ML-driven healthcare platform designed to predict CKD progression using
+eGFR trends, creatinine slope and patient vitals from IoT devices and
+clinical records.
 
-### 🪨 Rockfall Prediction
-A machine learning system for predicting rockfall events using environmental and geological features.
+**Tech:** Python • Machine Learning • Flask • MERN • IoT • Docker
 
-**Model:** Random Forest  
-**R² Score:** 0.9114
-
----
-
-### 🩺 RenalSense
-An AI-powered health monitoring prototype combining IoT sensors with a machine learning backend.
-
-**Tech:** Arduino • MAX30102 • Python • Flask • Machine Learning
+- Developed ML-based CKD progression prediction
+- Implemented feature engineering and ensemble learning
+- Built real-time anomaly detection
+- Developed REST APIs and scalable model-serving infrastructure
 
 ---
 
-### 🔐 Phishing Detection
-A machine learning-based phishing detection system using deep learning and ensemble techniques.
+## 🤖 CareerMate — AI-Powered Career Guidance Platform
 
-**Tech:** CNN • LSTM • XGBoost • Federated Learning • SHAP • ONNX
+An AI-powered career platform combining **RAG, LLMs, embeddings and NLP**
+for personalized career guidance.
+
+**Tech:** Python • Sentence Transformers • spaCy • Scikit-learn • PostgreSQL
+• pgvector • Flask • LLM APIs
+
+- Built a RAG-based career chatbot
+- Implemented semantic retrieval using sentence embeddings
+- Developed resume intelligence and job-fit scoring
+- Implemented NLP-based skill-gap extraction
+- Built personalized job and course recommendations
 
 ---
 
-## 🏆 Achievements
+## 🛍️ Little Bloom — AI-Powered E-Commerce Platform
 
-- 🥇 1st Prize – Paper Presentation at Karpagam College
-- 🚀 Participated in Smart India Hackathon
-- 🏆 Participated in multiple national-level hackathons
-- 🤖 Worked on AI/ML and full-stack projects
-- 📚 Continuously practicing DSA and competitive programming
+A production-ready full-stack e-commerce platform with a
+**4-layer hybrid recommendation engine**.
+
+**Tech:** React • Spring Boot • PostgreSQL • PyTorch • FastAPI •
+Scikit-learn • XGBoost • Redis
+
+- Built REST APIs and full-stack application architecture
+- Implemented collaborative filtering
+- Implemented TF-IDF content-based recommendations
+- Added context-aware recommendation scoring
+- Developed a PyTorch neural collaborative filtering model
+- Achieved 60% Precision@5 and 100% Recall@5
 
 ---
 
-## 💡 Currently Learning
+## 📚 DreamLand — Language Learning Platform
+
+A scalable full-stack language-learning platform with authentication,
+course progression and registration features.
+
+**Tech:** React • Node.js • Express.js • MongoDB • AWS EC2
+
+- Built full-stack application features
+- Designed RESTful APIs
+- Implemented lesson tracking and progress persistence
+- Deployed backend services using AWS EC2
+
+---
+
+# 🏆 Achievements
+
+🥇 First Place — Paper Presentation, Karpagam College of Engineering  
+🥇 First Place — Project Expo, KPR College of Engineering  
+🥇 First Place — Paper Presentation, KPR College of Engineering  
+🥈 Fifth Place — National Level Hackathon, Panimalar College of Engineering  
+🚀 Shortlisted — Smart India Hackathon Internal Round  
+👩‍💻 Top 400 Participants — Women Who Hackathon 2026  
+
+---
+
+# 📚 Certifications
+
+- Google Cloud Machine Learning Engineer Certification
+- Certified in Artificial Intelligence — Saylor Academy
+- Introduction to Generative AI — IBM SkillBuild
+- Mastering Java Programming — NPTEL
+- Design Thinking — NPTEL
+- GitHub Workflow Mastery — Unstop
+- Google Analytics Certification
+
+---
+
+# 💻 Coding Profiles
+
+### LeetCode
+**200+ Problems Solved**  
+Max Rating: **1462**
+
+### SkillRank
+**727+ Problems Solved**
+
+### CodeChef
+**250+ Problems Solved**
+
+---
+
+# 📈 What I'm Currently Working On
 
 ```text
 Data Structures & Algorithms
-        ↓
+          ↓
+Software Engineering
+          ↓
 Machine Learning
-        ↓
+          ↓
 Deep Learning
-        ↓
-Generative AI
-        ↓
-System Design
-        ↓
-Cloud & Scalable Applications
+          ↓
+Generative AI & LLMs
+          ↓
+RAG Applications
+          ↓
+System Design & Scalable Applications
